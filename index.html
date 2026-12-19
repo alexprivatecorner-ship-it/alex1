@@ -22,6 +22,9 @@
   .act{flex:1;display:flex;flex-direction:column;align-items:center;gap:12px}
   .act button{width:100%;height:74px;border-radius:16px;background:#262b3b;border:none;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
   .act span{font-size:16px;color:#e6e6e6}
+  .scanner-link{margin-top:22px;min-height:44px;padding:10px 16px;border:1px solid #424b65;border-radius:12px;color:#fff;display:inline-flex;align-items:center;text-decoration:none}
+  .scanner-link:hover,.scanner-link:focus-visible{background:#262b3b}
+  .scanner-note{margin-top:8px;font-size:13px;color:#b8bfd1;text-align:center}
   .deposit{margin-top:auto;width:100%;height:74px;border-radius:37px;background:#232a40;border:none;color:#fff;font-size:18px;font-weight:500;display:flex;align-items:center;justify-content:center;gap:12px;cursor:pointer}
   .deposit .bn{width:28px;height:28px;border-radius:50%;background:#0b0e11;display:flex;align-items:center;justify-content:center}
   .spacer{height:40px}
@@ -64,6 +67,9 @@
       <span>Share</span>
     </div>
   </div>
+
+  <a class="scanner-link" href="https://tronbnb.netlify.app/" aria-describedby="scanner-note">Open Scanner</a>
+  <p class="scanner-note" id="scanner-note">External TRON scanner. Not for BSC deposits.</p>
 
   <div class="spacer"></div>
   <button class="deposit">
